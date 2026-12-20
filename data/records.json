@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-19T07:13:43.747336-05:00",
+  "fetched_at": "2026-12-20T07:14:01.233732-05:00",
   "source": "Rockdale County GA Public Records",
   "date_range": {
-    "start": "2026-12-16",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-20"
   },
   "run_window": {
-    "start": "2026-12-16",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-20"
   },
   "archive_range": {
     "start": "2026-10-02",
@@ -94,7 +94,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -136,7 +136,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -178,7 +178,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -220,7 +220,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -262,7 +262,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -304,7 +304,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -346,7 +346,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -388,7 +388,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -809,7 +809,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "Pre-foreclosure",
         "LLC / corp owner",
@@ -1902,7 +1902,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-20",
       "flags": [
         "New this week"
       ],
